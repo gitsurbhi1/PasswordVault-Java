@@ -1,0 +1,15 @@
+# Compiled Java files
+*.class
+
+# IntelliJ IDEA files
+*.iml
+/.idea
+
+# VS Code files
+/.vscode
+
+# Compiled output folder
+/out
+
+# Logs
+*.log
